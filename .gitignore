@@ -1,0 +1,11 @@
+drone_sec_env/*
+*/__pycache__/*
+*.log
+*.json
+*.csv
+*.env
+*.mp4
+*/__init__.py
+output/
+*.db
+__pycache__/
